@@ -1,6 +1,6 @@
 #!/bin/bash
 # Simulate, score and save each conversation. Usage: run.sh s1 s2 ...   (needs $RUNS and $DRIVE, set by the notebook)
-HERE=$(cd "$(dirname "$0")" && pwd); cd "$HERE/.."
+HERE=$(cd "$(dirname "$0")" && pwd); cd "$HERE/../dmlsd-fdsm-code-main"
 SIM=/content/venv/bin/python; PP=/content/venv-pp/bin/python; LOG=$RUNS/logs
 mkdir -p "$LOG" "$DRIVE"
 save() { rm -rf "$DRIVE/$1.tmp"; cp -r "$RUNS/$1" "$DRIVE/$1.tmp" && rm -rf "$DRIVE/$1" && mv "$DRIVE/$1.tmp" "$DRIVE/$1" && echo "saved $1 to Drive"; }

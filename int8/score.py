@@ -7,7 +7,7 @@ from dcl_simulation.evaluation import (evaluate_interaction, evaluate_judge, eva
                                        evaluate_wer, load_episode, write_evaluation)
 from dcl_simulation.records import ComponentInfo
 
-REPO = Path(__file__).resolve().parents[1]
+REPO = Path(__file__).resolve().parents[1] / "dmlsd-fdsm-code-main"
 MODEL = "google/gemini-3.8-flash"
 
 

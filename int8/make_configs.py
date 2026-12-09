@@ -5,7 +5,7 @@ import requests
 from bs4 import BeautifulSoup
 
 HERE = Path(__file__).resolve().parent
-REPO, OUT = HERE.parent, HERE / "configs"
+REPO, OUT = HERE.parent / "dmlsd-fdsm-code-main", HERE / "configs"
 OUT.mkdir(exist_ok=True)
 
 
