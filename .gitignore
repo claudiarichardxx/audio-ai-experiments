@@ -8,5 +8,4 @@ dist/
 .env
 .env.*
 !.env.example
-results/
 models/
